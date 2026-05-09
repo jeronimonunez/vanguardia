@@ -196,12 +196,27 @@ h2 {
   display: block;
 }
 
+.poster-lista {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.35rem 0.55rem;
+  border-radius: 8px;
+  background: rgba(16, 45, 107, 0.9);
+  color: #fff;
+  font-family: "Archivo Black", sans-serif;
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
 .poster-slogan {
   position: absolute;
   left: 1rem;
   bottom: 1rem;
   color: #fff;
-  font-size: 1.05rem;
+  font-size: 1.5rem;
+  max-width: 19ch;
   text-transform: uppercase;
   font-weight: 800;
   line-height: 1.1;
@@ -274,6 +289,45 @@ h2 {
 
 .proposal-card p {
   margin: 0.6rem 0 0;
+}
+
+.proposal-subhead {
+  margin-top: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.proposal-subhead p {
+  margin: 0;
+  font-weight: 800;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-size: 0.95rem;
+}
+
+.proposal-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.proposal-mini {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  padding: 0.8rem;
+}
+
+.proposal-mini h3 {
+  font-size: 0.9rem;
+  line-height: 1.1;
+  margin-bottom: 0.45rem;
+}
+
+.proposal-mini p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #243b6a;
 }
 
 .team-grid {
@@ -391,6 +445,10 @@ input {
   .proposal-grid,
   .team-grid {
     grid-template-columns: 1fr;
+  }
+
+  .proposal-mini-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .main-nav {
